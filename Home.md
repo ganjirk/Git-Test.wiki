@@ -1,13 +1,25 @@
-Welcome to the Git-Test wiki!
+$ git Head .
 
-git clone
+-- Create new branch
+$ git checkout -b newbranch existingbranch
 
-git add .
+-- Switch to branch
+$ git checkout newbranch
 
-git status
+-- merge changes to master without a fast-forward
 
-git commit -m ""
+$ git checkout master
+$ git merge --no-ff newbranch
 
-git push origin master
+$ git clone
 
-git Head .
+-- add files for commit
+$ git add .
+
+-- Current files status
+$ git status
+
+-- commit all changed files at once
+$ git commit -m ""
+
+$ git push origin master
