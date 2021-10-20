@@ -12,6 +12,7 @@ $ git checkout newbranch
 
 
 $ git checkout master
+
 $ git merge --no-ff newbranch
 
 $ git clone
